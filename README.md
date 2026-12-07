@@ -9,7 +9,7 @@ Comparison of Hill Climbing (HC), Tabu Search, Simulated Annealing and Genetic A
 - `notebooks/06_Experimental_Comparison.ipynb`: final comparison and statistical analysis.
 - `data/`: dataset instructions and local dataset location.
 - `results/`: raw tuning and evaluation records, selected settings, summary statistics, best routes and hypothesis tests.
-- `figures/`: five saved performance graphs.
+- `figures/`: saved performance graphs.
 - `src/` and `tests/`: supporting utilities and unit tests.
 
 ## Setup and execution
@@ -49,12 +49,24 @@ Tuning uses seeds 10–19 on 30 and 50 cities (200 records). Final evaluation us
 | 40 | 617.70 | 603.28 |
 | 50 | 938.71 | 733.05 |
 
-GA achieves approximately 21.91% shorter mean distance on the 50-city instance. HC has lower mean distances at 10–30 cities. These empirical results do not prove global optimality. Runtime depends on hardware and random subsets contribute to distance variation.
+GA achieves approximately 21.91% shorter mean distance on the 50-city instance. HC has lower mean distances at 10–30 cities. These empirical results do not prove global optimality. Runtime depends on hardware; the timer excludes distance-matrix construction. Random subsets contribute to distance variation. The Holm-adjusted paired tests indicate differences favouring HC at 20 and 30 cities and GA at 50 cities, but do not establish significant differences at 10 or 40 cities.
 
 ## Verification and limitations
 
-All 16 unit tests passed in the verification environment. All 200 tuning distances, 300 final trial distances and 10 best-route distances were independently recalculated from the supplied coordinates and agreed within floating-point precision. Raw CSVs are included alongside the summary tables and figures recovered from saved notebook outputs. Full fresh execution of all six notebooks after the dataset path changes remains to be verified. The tests cover route validation, preliminary GA crossover and mutation, and HC swap neighbours; they do not cover every operator in the final experiment.
+The original archive includes a recorded numerical reproducibility pass for seven CSV files, excluding runtime. The tests cover route validation, preliminary GA crossover and mutation, and HC swap neighbours; they do not cover every operator in the final experiment. See the review verification record accompanying this revision for the checks actually executed. The original saved results are retained unless explicitly regenerated.
 
-## Responsible use
+The HC tuning grid does not include 2-opt without restarts, so the effects of both changes cannot be fully separated. The GA grid varies population size, mutation probability and tournament size, but not the types of crossover or mutation. These results are not evidence of universal superiority or certified optimality.
 
-Use the authorised course dataset and respect its redistribution conditions. Do not publish third-party code or teaching materials without permission. Review source provenance and disclose AI assistance accurately under university policy. No redistribution licence is asserted for the course dataset.
+## Code provenance and AI assistance
+
+The original author/source of the preliminary implementations has not been established during this review. The student must confirm whether authorised module worksheets or other permitted sources were used and cite those sources accurately. In particular, the Tabu Search and Simulated Annealing implementations require provenance review. If any implementation contains unauthorised copied code, it must not be submitted. No changes in this revision are intended to disguise source similarity.
+
+ChatGPT assisted this revision with documentation review, input validation and experimental reporting. The student's full disclosure must also describe any earlier AI assistance accurately, in accordance with the assessment brief. The student must understand and be able to explain the code.
+
+## Academic references
+
+The original report cites Johnson, D. S. and McGeoch, L. A. (1997), *The traveling salesman problem: A case study in local optimization*, in *Local Search in Combinatorial Optimization*, pp. 215–310. This is a background reference, not a verified source attribution for the repository code. Add the actual sources consulted for the algorithms, operators and statistical methods before submission.
+
+## Software and dataset licensing
+
+Dependencies are listed in `requirements.txt`; consult each project's licence for the installed version. The course dataset is present in the original archive. Redistribution permission has not been verified; do not publish it without permission. The assessment requires individual work and restricts copying code from online sources. Confirm the repository's visibility and any redistribution conditions with the module tutor.
