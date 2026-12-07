@@ -21,12 +21,18 @@ python -m pip install -r requirements.txt
 python -m jupyter lab
 ```
 
-Place the authorised 50-city CSV at `data/cities.csv` with columns `City`, `X`, `Y`. Run notebooks 01–04 for the preliminary comparison, then 05 before 06. Use Restart Kernel and Run All Cells. Running the experiments may overwrite saved results; retain a copy if needed.
+The supplied dataset is located at `data/cities.csv` with columns `City`, `X`, `Y`. Run notebooks 01–04 for the preliminary comparison, then 05 before 06. Use Restart Kernel and Run All Cells. Running the experiments may overwrite saved results; retain a copy if needed.
 
-Run the existing unit tests from the repository root:
+Run the unit tests from the repository root:
 
 ```bash
 python -m pytest tests -v
+```
+
+To execute all six notebooks in a temporary copy without overwriting saved results:
+
+```bash
+python verify_notebooks.py
 ```
 
 ## Experimental methodology
@@ -47,7 +53,7 @@ GA achieves approximately 21.91% shorter mean distance on the 50-city instance. 
 
 ## Verification and limitations
 
-The existing two unit tests passed. All 200 tuning distances, 300 final trial distances and 10 best-route distances were independently recalculated from the supplied coordinates and agreed within floating-point precision. Raw CSVs are included alongside the summary tables and figures recovered from saved notebook outputs. Full fresh execution of all six notebooks after the dataset path changes remains to be verified. The two unit tests do not cover every algorithm operator.
+All 16 unit tests passed in the verification environment. All 200 tuning distances, 300 final trial distances and 10 best-route distances were independently recalculated from the supplied coordinates and agreed within floating-point precision. Raw CSVs are included alongside the summary tables and figures recovered from saved notebook outputs. Full fresh execution of all six notebooks after the dataset path changes remains to be verified. The tests cover route validation, preliminary GA crossover and mutation, and HC swap neighbours; they do not cover every operator in the final experiment.
 
 ## Responsible use
 
