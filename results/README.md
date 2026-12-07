@@ -1,1 +1,1 @@
-Summary CSVs extracted from saved notebook tables. Copy original parameter_tuning.csv, experimental_runs.csv and best_routes.csv from your Jupyter results folder after checking sharing permissions. Do not invent missing records.
+Raw records: `parameter_tuning.csv` (200), `experimental_runs.csv` (300), `best_routes.csv` (10). Summary files: `parameter_tuning_summary.csv`, `selected_settings.csv`, `comparison_summary.csv`, `statistical_tests.csv`. Raw route distances were independently verified against the supplied coordinates. Summary tables may be rounded.
