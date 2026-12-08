@@ -1,6 +1,6 @@
 # Figures
 
-Individual convergence graphs are extracted from saved notebook outputs. GA 10-city graph comes from Genetic_Algo. (1).ipynb because Genetic Algorithm (2).ipynb has no 10-city output; other GA graphs come from the latter. Stage comparison best-distance plots are generated from saved summary tables (rounded values); other comparison plots are extracted. Stage 2 uses three runs and is preliminary. No experiments were rerun.
+I have added seperated saved output.So i have tested first on 10 cities than 20 cities than increases the data of cities till 50 cities and check in this three algorithm first in stage 1 (Hill Climbing,Tabu Search Algorithm and Simulated Annealing ).In that i got Hill climbing to get shortest distances among this 3 Algorithm and then the Stage 2,In that i have compare the best from the stage 1 with Genetic Algorithim and then i have found the GA is the best and shortest .I have uploaded all figure in order for better understanding.
 
 Sources:
 - 01_Hill_Climbing: Hill_Climbing (2)(1).ipynb
