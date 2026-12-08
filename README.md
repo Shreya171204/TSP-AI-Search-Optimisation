@@ -1,12 +1,15 @@
-# TSP AI Search and Optimisation
+- notebooks/05_Stage_1_Comparison.ipynb: Comparison of Hill Climbing, Tabu Search and Simulated Annealing.
+- notebooks/06_Stage_2_Comparison.ipynb: Comparison of Hill Climbing and Genetic Algorithm.
+- archive/: Previous parameter tuning and experimental comparison.# TSP AI Search and Optimisation
 
 Comparison of Hill Climbing (HC), Tabu Search, Simulated Annealing and Genetic Algorithm (GA) for the closed Euclidean Travelling Salesman Problem (TSP). Each route visits every selected city once and returns to its starting city.
 
 ## Repository structure
 
 - `notebooks/01_Hill_Climbing.ipynb` to `04_Genetic_Algorithm.ipynb`: preliminary algorithm implementations.
-- `notebooks/05_Parameter_Tuning.ipynb`: HC and GA parameter tuning.
-- `notebooks/06_Experimental_Comparison.ipynb`: final comparison and statistical analysis.
+- notebooks/05_Stage_1_Comparison.ipynb: Comparison of Hill Climbing, Tabu Search and Simulated Annealing.
+- notebooks/06_Stage_2_Comparison.ipynb: Comparison of Hill Climbing and Genetic Algorithm.
+- archive/: Previous parameter tuning and experimental comparison.
 - `data/`: dataset instructions and local dataset location.
 - `results/`: raw tuning and evaluation records, selected settings, summary statistics, best routes and hypothesis tests.
 - `figures/`: saved performance graphs.
